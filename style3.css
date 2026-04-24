@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: pink;
+}
+
+.titles {
+  text-align: center;
+  margin: 20px;
+}
+
+.containerr {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.cardd {
+  display: flex;
+  flex-direction: column;
+  width: 250px;
+  background-color: white;
+  border-radius: 10px;
+  padding: 15px;
+  margin: 10px;
+  text-align: center;
+}
+
+.cardd img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.box {
+  background-color: brown;
+  padding: 15px;
+  margin: 5px;
+}

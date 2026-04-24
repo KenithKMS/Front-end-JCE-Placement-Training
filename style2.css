@@ -1,0 +1,9 @@
+div {
+    display: block;
+    background-color: blue;
+}
+
+span {
+    display: inline;
+    background-color: brown;
+}

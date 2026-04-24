@@ -1,0 +1,12 @@
+.grid{
+    display: grid;
+    grid-template-columns: 100px 100px 100px 100px 100px;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 100px 100px 100px 100px 100px;
+    gap: 20px;
+  }
+  .grid div{
+    background-color: rgba(99, 223, 28, 0.651);
+    padding: 40px;
+    font-size: 30px;
+  }
